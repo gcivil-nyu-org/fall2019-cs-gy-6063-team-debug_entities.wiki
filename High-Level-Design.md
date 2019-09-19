@@ -10,7 +10,7 @@ Explain who this user is
 
 ## User
 
-Explain who this user is
+The user is an individual that wishes to connect with others on ShowUp. This user may either be a solo individual or an individual already a part of a squad.
 
 ## Administrator
 
