@@ -6,7 +6,7 @@ foo
 
 ## Provider
 
-This user is someone who updates the list of all the events that will appear on the events screen on ShowUp. This user can be from the organizing team of event or could be a member of ShowUp team responsible to update the list of events.
+This user is someone who updates the list of all the events that will appear on the events screen on ShowUp. This user can be from the organizing team of an event or a member of ShowUp team responsible to update the list of all events that appear on ShowUp.
 
 ## User
 
