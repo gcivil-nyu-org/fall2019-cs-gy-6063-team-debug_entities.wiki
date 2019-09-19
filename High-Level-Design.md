@@ -14,7 +14,11 @@ The user is an individual that wishes to connect with others on ShowUp. This use
 
 ## Administrator
 
-Explain who this user is
+Administrators are members of Team Debug Entities. Their responsibilities include:
+* Keeping ShowUp up and running
+* Creating new features
+* Ensuring that concert data is up-to-date so that users have access to the latest events
+* Ensuring that users are following the rules and not scamming or harassing each other
 
 ### Epics
 
