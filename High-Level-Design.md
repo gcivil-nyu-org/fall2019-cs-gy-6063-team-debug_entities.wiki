@@ -1,8 +1,8 @@
-High Level Context diagram:
+# High-Level Context Diagram
 
-foo
+![](https://i.imgur.com/9jnTLAP.png)
 
-# User Personas:
+# User Personas
 
 ## Provider
 
@@ -28,7 +28,7 @@ Administrators are members of Team Debug Entities. Their responsibilities includ
 * As a typical user I want to be able to go to shows with particular people.
 * As a typical user I want to know the vibe and genres of concerts.
 
-## Register:
+## Register
 
 Explain how this epic work. "The provider registers with the system" Provide enough details to give high level understanding what functionality this Epic provides. Think "when this epic is completed the system is available for the this kind of user persona to do
 
