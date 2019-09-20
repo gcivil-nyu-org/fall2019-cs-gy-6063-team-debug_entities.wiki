@@ -20,7 +20,7 @@ Administrators are members of Team Debug Entities. Their responsibilities includ
 * Ensuring that concert data is up-to-date so that users have access to the latest events
 * Ensuring that users are following the rules and not scamming or harassing each other
 
-### Epics
+# Epics
 
 ## Register:
 
