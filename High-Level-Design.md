@@ -27,9 +27,3 @@ Administrators are members of Team Debug Entities. Their responsibilities includ
 * As a typical user I want to know who is interested in the same music as I am.
 * As a typical user I want to be able to go to shows with particular people.
 * As a typical user I want to know the vibe and genres of concerts.
-
-## Register
-
-Explain how this epic work. "The provider registers with the system" Provide enough details to give high level understanding what functionality this Epic provides. Think "when this epic is completed the system is available for the this kind of user persona to do
-
-...All other use cases here
