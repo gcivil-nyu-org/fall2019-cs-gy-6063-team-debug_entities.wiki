@@ -22,11 +22,11 @@ Administrators are members of Team Debug Entities. Their responsibilities includ
 
 # Epics
 
-* As a typical user I want to go to more shows
-* As a typical user I want to find people to go to shows with 
-* As a typical user I want to know who is interested in the same music as I am
+* As a typical user I want to go to more shows.
+* As a typical user I want to find people to go to shows with.
+* As a typical user I want to know who is interested in the same music as I am.
 * As a typical user I want to be able to go to shows with particular people.
-* As a typical user I want to know the vibe and genres of concerts
+* As a typical user I want to know the vibe and genres of concerts.
 
 ## Register:
 
