@@ -22,8 +22,11 @@ Administrators are members of Team Debug Entities. Their responsibilities includ
 
 # Epics
 
-* As a typical user I want to go to more shows.
-* As a typical user I want to find people to go to shows with.
-* As a typical user I want to know who is interested in the same music as I am.
-* As a typical user I want to be able to go to shows with particular people.
-* As a typical user I want to know the vibe and genres of concerts.
+* As a provider I want to be able to list available shows in NYC.
+* As a user I want to discover new or related music based on my interests.
+* As a user I want to create a profile where all my preferences and shows I’m interested in is stored.
+* As a user I want to connect with others based preferences/interests.
+* As a user I want to find people to go to shows with.
+* As a user I want to be able to manage my own profile.
+* As an administrator I want to be able to manage user profiles. 
+* As an administrator I want to manage the type of content accessible to users. 
