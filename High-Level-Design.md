@@ -1,6 +1,6 @@
 # High-Level Context Diagram
 
-![](https://i.imgur.com/9jnTLAP.png)
+![](https://i.imgur.com/WDjOKRR.png)
 
 # User Personas
 
