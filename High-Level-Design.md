@@ -6,7 +6,7 @@
 
 ## Data Source
 
-This is the datasource using the SeatGeek and Spotify API from where we update the list of all the events that will appear on the events screen for users on ShowUp. This data source will be responsible for updating the list of all events on ShowUp.
+The data sources are SeatGeek and Spotify. Their APIs provide the list of upcoming shows.
 
 ## User
 
