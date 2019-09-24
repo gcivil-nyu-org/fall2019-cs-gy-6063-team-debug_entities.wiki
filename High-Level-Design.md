@@ -22,10 +22,10 @@ Administrators are members of Team Debug Entities. Their responsibilities includ
 
 # Epics
 
-* As a data source I want the ability to list available shows in NYC.
-* As a user I want the ability to create and manage my account.
-* As a user I want the ability to specify the type of music I am interested in.
-* As a user I want the ability to connect with others based preferences/interests.
-* As a user I want the ability to report misconduct by other users.
-* As an administrator I want the ability to manage the type of content accessible to users. 
-* As an administrator I want the ability to be able to manage user profiles. 
+* As a data source, I want the ability to list available shows in NYC.
+* As a user, I want the ability to create and manage my account.
+* As a user, I want the ability to specify the type of music I am interested in.
+* As a user, I want the ability to connect with others based preferences/interests.
+* As a user, I want the ability to report misconduct by other users.
+* As an administrator, I want the ability to manage the type of content accessible to users. 
+* As an administrator, I want the ability to be able to manage user profiles. 
