@@ -10,15 +10,16 @@ This is the datasource using the SeatGeek and Spotify API from where we update t
 
 ## User
 
-The user is an individual that wishes to connect with others on ShowUp. This user may either be a solo individual or an individual already a part of a squad.
+The users are individuals that wish to connect with others. These users may either be solo individuals or individuals already part of a squad.
 
 ## Administrator
 
-Administrators are members of Team Debug Entities. Their responsibilities include:
-*   Keeping ShowUp up and running
-*   Creating new features
-*   Ensuring that concert data is up-to-date so that users have access to the latest events
-*   Ensuring that users are following the rules and not scamming or harassing each other
+The administrators are members of team_debug_entities. Their responsibilities include, but are not limited to:
+
+*   Ensuring that data is up-to-date.
+*   Ensuring that users are following community guidelines.
+*   Maintaining/upkeeping the app.
+*   Implementing new features.
 
 # Epics
 
