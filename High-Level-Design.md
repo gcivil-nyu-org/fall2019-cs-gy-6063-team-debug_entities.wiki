@@ -6,7 +6,7 @@
 
 ## Provider
 
-This is a datasource from  where we update the list of all the events that will appear on the events screen on ShowUp. This datasource is responsible for keeping the list of all events that appear on ShowUp updated.
+This is the datasource using the Seatgek and Spotify API from where we update the list of all the events that will appear on the events screen for users on ShowUp. This datasource will be responsible for updating the list of all events on ShowUp.
 
 ## User
 
