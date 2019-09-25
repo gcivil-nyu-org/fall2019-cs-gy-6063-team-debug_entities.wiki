@@ -51,7 +51,7 @@ Moderate Posts
 User Persona: Administrator
 The administrators will have the ability to remove content uploaded by users based on untruthful or pernicious content. 
 
-Ban Users/n
+Ban Users
 User Persona: Administrator
 The administrators will have the ability to remove users based on pernicious content. 
 
