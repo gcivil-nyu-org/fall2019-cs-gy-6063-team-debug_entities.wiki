@@ -23,35 +23,35 @@ The administrators are members of team_debug_entities. Their responsibilities in
 
 # Epics
 
-* List Upcoming Shows
-User Persona: Data Source
-We will connect to Seat Geeks’ API to fetch concert data. 
+*   List Upcoming Shows  
+    User Persona: Data Source  
+    We will connect to Seat Geeks’ API to fetch concert data. 
 
-* Create Account
-User Persona: User
-The user will have the ability to sign up with an email and will be prompted to enter a password. 
+*   Create Account  
+    User Persona: User  
+    The user will have the ability to sign up with an email and will be prompted to enter a password.  
 
-* Manage Account
-User Persona: User
-The user will have the ability to change email and password. 
+*   Manage Account  
+    User Persona: User  
+    The user will have the ability to change email and password. 
 
-* Specify Music Interests
-User Persona: User
-The user will have the ability to select music genres and music types they’re interested in.
+*   Specify Music Interests  
+    User Persona: User  
+    The user will have the ability to select music genres and music types they’re interested in.  
 
-* Connect with Others
-User Persona: User
-The user will have the ability to view other users with similar music preferences as well as similar show interests. 
+*   Connect with Others  
+    User Persona: User  
+    The user will have the ability to view other users with similar music preferences as well as similar show interests.  
 
-* Report other Users
-User Persona: User
-The user will have the ability to report other users for malicious content. 
+*   Report other Users  
+    User Persona: User  
+    The user will have the ability to report other users for malicious content.  
 
-* Moderate Posts
-User Persona: Administrator
-The administrators will have the ability to remove content uploaded by users based on untruthful or pernicious content. 
+*   Moderate Posts
+    User Persona: Administrator  
+    The administrators will have the ability to remove content uploaded by users based on untruthful or pernicious content. 
 
-* Ban Users
-User Persona: Administrator
-The administrators will have the ability to remove users based on pernicious content. 
+*   Ban Users  
+    User Persona: Administrator  
+    The administrators will have the ability to remove users based on pernicious content. 
 
