@@ -6,5 +6,12 @@ To use the SeatGeek API, you need a Client ID and a Secret ID. Here's ShowUp's a
 | Client ID | MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ |
 | Secret ID | c4b725c8a9657755050a1e36548f89dee2666e1b62a14af397e0576162ef0659 |
 
+## Examples
+* [Events within 1 mile of ZIP code 11201](https://api.seatgeek.com/2/events?geoip=11201&range=1mi&client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ)
+* [Events within 1 mile of ZIP code 11201, sorted by popularity](https://api.seatgeek.com/2/events?geoip=11201&range=1mi&client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ&sort=score.desc)
+* [Events within 1 mile of ZIP code 11201 with tickets available for less than $15](https://api.seatgeek.com/2/events?geoip=11201&range=1mi&client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ&sort=score.desc&lowest_price.lt=15)
+* [Events at Barclays Center in October 2019](https://api.seatgeek.com/2/events?client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ&sort=score.desc&venue.id=7546&datetime_utc.gte=2019-10-01&datetime_utc.lte=2019-10-31)
+
+
 ## Documentation
 Information about SeatGeek's API and how to use it can be found here: https://platform.seatgeek.com/
