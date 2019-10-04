@@ -15,9 +15,10 @@ To use the SeatGeek API, you need a Client ID and a Secret ID. Here's ShowUp's a
 ## Notes
 * The API does not support searching by genre directly in the URL, but the data does include genre info so we can filter it ourselves.
 * The documentation does not mention any limit to how much data you can get from the API.
-* Because ShowUp is specifically for finding concerts in NYC, we can use the API to search for concerts within 15 miles of ZIP Code 11201. That gives us this region:
+* If the user wants to search in the entirety of NYC, we can use search for concerts within 15 miles of ZIP Code 11201. That gives us this region:
 
 ![Search Region](https://i.imgur.com/oPzGD6Lm.png)
+* (add regions for each borough)
 
 ## Documentation
 Information about SeatGeek's API and how to use it can be found here: https://platform.seatgeek.com/
