@@ -12,8 +12,10 @@ To use the SeatGeek API, you need a Client ID and a Secret ID. Here's ShowUp's a
 * [Events within 1 mile of ZIP code 11201 with tickets available for less than $15](https://api.seatgeek.com/2/events?geoip=11201&range=1mi&client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ&sort=score.desc&lowest_price.lt=15)
 * [Events at Barclays Center in October 2019](https://api.seatgeek.com/2/events?client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ&sort=score.desc&venue.id=7546&datetime_utc.gte=2019-10-01&datetime_utc.lte=2019-10-31)
 
-## Caveats
-The API does not support searching by genre directly in the URL, but the data does include genre info so we can filter it ourselves.
+## Notes
+* The API does not support searching by genre directly in the URL, but the data does include genre info so we can filter it ourselves.
+* The documentation does not mention any limit to how much data you can get from the API.
+
 
 ## Documentation
 Information about SeatGeek's API and how to use it can be found here: https://platform.seatgeek.com/
