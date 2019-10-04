@@ -7,6 +7,7 @@ To use the SeatGeek API, you need a Client ID and a Secret ID. Here's ShowUp's a
 | Secret ID | c4b725c8a9657755050a1e36548f89dee2666e1b62a14af397e0576162ef0659 |
 
 ## Examples
+The search/filtering features of the SeatGeek API that are relevant for ShowUp are location, date/time, performer, and price. Here are some examples of what the API returns with such searches.
 * [Events within 1 mile of ZIP code 11201](https://api.seatgeek.com/2/events?geoip=11201&range=1mi&client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ)
 * [Events within 1 mile of ZIP code 11201, sorted by popularity](https://api.seatgeek.com/2/events?geoip=11201&range=1mi&client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ&sort=score.desc)
 * [Events within 1 mile of ZIP code 11201 with tickets available for less than $15](https://api.seatgeek.com/2/events?geoip=11201&range=1mi&client_id=MTg3MzUxNzB8MTU3MDE1NTY1OS45MQ&sort=score.desc&lowest_price.lt=15)
@@ -15,7 +16,7 @@ To use the SeatGeek API, you need a Client ID and a Secret ID. Here's ShowUp's a
 ## Notes
 * The API does not support searching by genre directly in the URL, but the data does include genre info so we can filter it ourselves.
 * The documentation does not mention any limit to how much data you can get from the API.
-* The API supports geographically searching within a certain radius of certain coordinates. Here are the coordinates and radii for searching within each borough.
+* The API supports geographically searching within a certain radius of certain coordinates. Here are the coordinates and radii for searching within each borough. Keep in mind that with this method, it's impossible to perfectly isolate the boroughs because they're not circular.
 
 | Borough | Latitude | Longitude | Radius | Map |
 | ---- | ---- | ---- | ---- | ---- |
