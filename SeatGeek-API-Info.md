@@ -21,7 +21,7 @@ The search/filtering features of the SeatGeek API that are relevant for ShowUp a
 | Borough | Latitude | Longitude | Radius | Map |
 | ---- | ---- | ---- | ---- | ---- |
 | All of NYC | 40.713982 | -73.979996 | 15 miles | [Link](https://www.mapdevelopers.com/draw-circle-tool.php?circles=%5B%5B24140.1%2C40.7139818%2C-73.9799963%2C%22%23AAAAAA%22%2C%22%23000000%22%2C0%5D%5D)
-| Manhattan | 40.768608 | -73.979310 | 4.5 miles | [Link](https://www.mapdevelopers.com/draw-circle-tool.php?circles=%5B%5B7307.14%2C40.7686077%2C-73.9793097%2C%22%23AAAAAA%22%2C%22%23000000%22%2C0%5D%5D) |
+| Manhattan | 40.779527 | -73.966263 | 6 miles | [Link](https://www.mapdevelopers.com/draw-circle-tool.php?circles=%5B%5B9656.04%2C40.7802784%2C-73.9659915%2C%22%23AAAAAA%22%2C%22%23000000%22%2C0.4%5D%5D) |
 | Brooklyn | 40.643222 | -73.949258 | 5 miles | [Link](https://www.mapdevelopers.com/draw-circle-tool.php?circles=%5B%5B8060.07%2C40.6432218%2C-73.9492581%2C%22%23AAAAAA%22%2C%22%23000000%22%2C0%5D%5D) |
 | Queens | 40.720977 | -73.810735 | 6.5 miles | [Link](https://www.mapdevelopers.com/draw-circle-tool.php?circles=%5B%5B10898.86%2C40.720977%2C-73.8107349%2C%22%23AAAAAA%22%2C%22%23000000%22%2C0%5D%5D) |
 | The Bronx | 40.859827 | -73.862867 | 4 miles | [Link](https://www.mapdevelopers.com/draw-circle-tool.php?circles=%5B%5B6438.4%2C40.8598274%2C-73.8628671%2C%22%23AAAAAA%22%2C%22%23000000%22%2C0%5D%5D) |
