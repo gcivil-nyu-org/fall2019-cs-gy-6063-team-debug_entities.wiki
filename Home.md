@@ -2,7 +2,27 @@ Welcome to the fall2019-cs-gy-6063-team-debug_entities wiki!
 
 # Table of Contents
 
+## High-Level Stuff
+
 *   [High-Level Analysis](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/High-Level-Analysis)
 *   [High-Level Design](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/High-Level-Design)
-* [SeatGeek API Info](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/SeatGeek-API-Info)  
+
+## Epics
+
+### Data Source: List Upcoming Shows
+* [SeatGeek API](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/SeatGeek-API)  
+
+### User: Create Account
 * [Email Verification](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/Email-Verification)
+
+### User: Manage Account
+
+### User: Specify Music Interests
+
+### User: Connect With Others
+
+### User: Report Other Users
+
+### Administrator: Moderate Posts
+
+### Administrator: Ban Users
