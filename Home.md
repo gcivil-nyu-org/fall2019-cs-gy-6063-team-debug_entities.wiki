@@ -13,7 +13,7 @@ Welcome to the fall2019-cs-gy-6063-team-debug_entities wiki!
 * [SeatGeek API](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/SeatGeek-API)  
 
 ### User: Create Account
-* [Sign Up] (https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/User-Sign-Up-(Front-End-and-Back-End))
+* [Sign Up](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/User-Sign-Up-(Front-End-and-Back-End))
 * [Email Verification](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/Email-Verification)
 
 ### User: Manage Account
