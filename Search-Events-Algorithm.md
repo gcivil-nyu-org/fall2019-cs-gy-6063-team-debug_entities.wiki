@@ -15,6 +15,6 @@ Back End:
 
 The POST request for the events form submit button will give out all the search criterions for the event provided by user.
 
-We will use raw SQL queries and Python to filter the events from concert table based on the search criterions provided by the user.
+We will use raw SQL queries and Python to filter the events from concert table based on the search criterions provided by the user. The resulting rows of events will be ordered by eventID for now.
 
 Here is a good description of the idea - [SQL Raw Queries](https://docs.djangoproject.com/en/2.2/topics/db/sql/)
