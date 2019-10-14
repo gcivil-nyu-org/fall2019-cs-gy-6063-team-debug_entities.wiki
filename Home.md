@@ -11,7 +11,7 @@ Welcome to the fall2019-cs-gy-6063-team-debug_entities wiki!
 
 ### Data Source: List Upcoming Shows
 * [SeatGeek API](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/SeatGeek-API)  
-
+*[Search Events Algorithm](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/Search-Events-Algorithm)
 ### User: Create Account
 * [Login User / SignUp Page](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/User-Sign-Up-(Front-End-and-Back-End))
 * [Email Verification](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/Email-Verification)
