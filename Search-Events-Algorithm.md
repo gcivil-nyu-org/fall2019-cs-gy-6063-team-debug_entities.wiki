@@ -1,6 +1,6 @@
 **Front End:**
 
-The events form template will have checkbox drop-down menus that specify parameters to filter out events. The following list details the search criterions for filtering out the event.
+The events form template will have checkbox drop-down menus that specify parameters to filter out events. The following list details the search criterion for filtering out the event.
 
 1. Borough - drop-down with ability to select multiple boroughs to list the events
 2. Venues - drop-down with ability to select multiple venues for the events
