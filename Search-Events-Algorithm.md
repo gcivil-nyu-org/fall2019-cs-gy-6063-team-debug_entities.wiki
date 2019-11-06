@@ -1,4 +1,4 @@
-Front End:
+**Front End:**
 
 The events form template will have checkbox drop-down menus that specify parameters to filter out events. The following list details the search criterions for filtering out the event.
 
@@ -10,6 +10,6 @@ The events form template will have checkbox drop-down menus that specify paramet
 
 In addition, all the events will be sorted in ascending order of date-time
 
-Back End:
+**Back End:**
 
 The GET request for the events form submit button will give out all the search criterion for the event provided by user.
