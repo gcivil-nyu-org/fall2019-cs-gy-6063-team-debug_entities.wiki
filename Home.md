@@ -21,7 +21,7 @@ Welcome to the fall2019-cs-gy-6063-team-debug_entities wiki!
 ### User: Specify Music Interests
 
 ### User: Connect With Others
-* [Implement Messaging](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/SeatGeek-API)
+* [Implement Messaging](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/Messaging-between-2-users.)
 
 ### User: Report Other Users
 
