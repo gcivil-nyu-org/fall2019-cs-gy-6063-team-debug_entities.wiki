@@ -21,7 +21,7 @@ Welcome to the fall2019-cs-gy-6063-team-debug_entities wiki!
 
 ### User: Specify Music Interests
 
-* [User Profile](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/User-Profile)
+* [Music Interests and User Profile](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/User-Profile)
 
 
 ### User: Connect With Others
