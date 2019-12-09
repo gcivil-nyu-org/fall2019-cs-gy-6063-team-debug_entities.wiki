@@ -17,6 +17,7 @@ Welcome to the fall2019-cs-gy-6063-team-debug_entities wiki!
 * [Email Verification](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/Email-Verification)
 
 ### User: Manage Account
+[Settings](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-debug_entities/wiki/Manage-Users)
 
 ### User: Specify Music Interests
 
